@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Rithi ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="heart-bg" id="heartBg"></div>
+
+    <div id="main-card" class="container">
+        <img src="akk.jpeg" alt="Rithi" class="profile-img">
+        <h1 class="animated-text">Hey Kuttachi, will you be my Valentine?</h1>
+        <div class="btn-group">
+            <button id="yesBtn" class="btn yes-btn">❤️ YES</button>
+            <button id="noBtn" class="btn no-btn">💔 NO</button>
+        </div>
+    </div>
+
+    <div id="success-screen" class="container hidden">
+        <div class="content-wrapper">
+            <h1 class="celebration-text">You made the right decision! 😍</h1>
+            <div id="rose-section" class="rose-container">
+                <p class="take-it-text">Take it, baby...</p>
+                <img src="rose.png" id="roseImg" alt="Rose">
+            </div>
+            <div id="final-quote" class="quote-box hidden">
+                <p class="valentine-text">Happy Valentine’s Day! ❤️</p>
+                <div class="dance-container">
+                    <img src="download-removebg-preview.png" alt="Dancing" class="dance-gif">
+                </div>
+                <button id="surpriseBtn" class="btn surprise-btn">Unlock a Surprise? ✨</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="question-screen" class="container hidden">
+        <h3>A Little Question...</h3>
+        <p>What is the word I love the most when you call me?</p>
+        <input type="text" id="answerInput" placeholder="Type it here..." autocomplete="off">
+        <button id="checkAnsBtn" class="btn yes-btn">Submit</button>
+        <p id="error-msg" class="error-text hidden">Nope! Try again ❤️</p>
+    </div>
+
+    <div id="gift-screen" class="hidden">
+        <div class="page-specific-bg"></div>
+        <div class="gift-container" id="giftBox">
+            <div class="gift-lid"></div>
+            <div class="gift-box-body"></div>
+        </div>
+        <div id="gift-content" class="hidden">
+            <img src="images.jpg" alt="Surprise" class="surprise-img">
+            <p class="romantic-para">Every mile between us is worth it, because no distance can change us. You are still my Valentine. I miss you so much today.</p>
+            <button id="finalClickBtn" class="btn yes-btn">Click Here! ✨</button>
+        </div>
+    </div>
+
+    <div id="final-language-screen" class="hidden">
+        <div class="lang-bg" id="langBg"></div>
+        <div class="heart-container">
+            <h2>Go and Check Your Bag! 🎒🎁</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
